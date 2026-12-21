@@ -4,6 +4,8 @@ title: Kouture theme documentation
 
 Kouture is a Shopify theme for independent fashion designers and artisan labels: brands that sell a small catalog and want every piece to carry its maker, its material and its making. It has three presets, Kouture, Zari and Khadi.
 
+[Get support](support.html) · [Release notes](changelog.html)
+
 ## 1. Getting started
 
 1. Add the theme from the Shopify Theme Store and pick a preset:
@@ -111,8 +113,7 @@ Kouture uses Shopify customer accounts through the account component in the head
 
 ## 7. Support
 
-[Open a support request](https://github.com/nktkarnany/kouture-docs/issues/new?template=support.yml). It needs a free GitHub account.
+[Send a support request](support.html). We reply within two business days.
 
-- We reply within two business days.
-- Support requests are public. Don't post passwords, staff account details or customer information. If we need to see your store, we'll ask you to send a collaborator request.
 - Check the sections above first; most setup questions are answered there.
+- Don't send passwords, staff account details or customer information. If we need to see your store, we'll ask you to send a collaborator request.

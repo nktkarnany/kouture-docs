@@ -1,3 +1,5 @@
 title: Kouture
 description: Documentation for the Kouture Shopify theme
 theme: jekyll-theme-minimal
+# Web app address of the shared support form script (almirah-docs/support-form). One script serves every theme.
+support_script: "https://script.google.com/macros/s/AKfycbyqfvtCEzKDh-yXl_3_CliKXDVnLjDsFHPDqW0ntPLu5JGZaGDEd-j9pQDJ367d4XnRLg/exec"
