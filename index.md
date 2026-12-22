@@ -51,6 +51,7 @@ Kouture is a Shopify theme for independent fashion designers and artisan labels:
 |---|---|
 | Hero fade | Up to three full-screen images that cross-fade behind a heading and two buttons. Includes a pause button |
 | Featured collection | A grid of product cards from one collection |
+| Featured product | One product with its photos, price, variant picker and buy buttons, built from the same blocks as the product page |
 | Craft story | A large image beside the story of a technique, with up to four facts |
 | Artisan spotlight | A maker's portrait, a quote and up to four of their products |
 | Editorial grid | A mosaic of captioned images (square, tall or wide tiles) |
@@ -60,11 +61,12 @@ Kouture is a Shopify theme for independent fashion designers and artisan labels:
 | Apps | App blocks anywhere on a page |
 
 ### Product page
-The product information section is built from blocks you can reorder: title, price, lead time, provenance passport, variant picker, quantity, buy buttons, restock request, installments, pickup availability, description, collapsible rows, complementary products, text, Custom Liquid and app blocks.
+The product information section is built from blocks you can reorder: title, price, lead time, provenance passport, variant picker, quantity, buy buttons, restock request, installments, pickup availability, description, collapsible rows, share links, complementary products, text, Custom Liquid and app blocks.
 
 - **Variant picker**: buttons or dropdowns. Color swatches come from the swatch color or image of each option value (set in the product's category metafields).
 - **Buy buttons**: dynamic checkout buttons (on by default), purchase options for subscriptions, and the gift card recipient form for gift card products.
 - **Restock request**: appears only when the selected variant is sold out. It sends you a contact form email with the product and variant. It does not send automatic alerts.
+- **Share links**: Facebook, Pinterest and X links for the product. They work without JavaScript.
 - **Media**: images, videos, YouTube and Vimeo videos and 3D models, with zoom. Selecting a variant shows its image first.
 - Below the product: **Provenance** (the maker and authenticity note), **Fabric close-up** (an image with numbered details) and **Related products**.
 
