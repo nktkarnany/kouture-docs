@@ -71,7 +71,7 @@ The product information section is built from blocks you can reorder: title, pri
 - Below the product: **Provenance** (the maker and authenticity note), **Fabric close-up** (an image with numbered details) and **Related products**.
 
 ### Collection, search and cart
-- **Collection banner** and **Product grid**: filters (from the Search and Discovery app), sort, removable filter chips, pagination and an option to show every Nth product wide.
+- **Collection banner** and **Product grid**: filters (from the Search and Discovery app), sort, removable filter chips, pagination and an option to show about every Nth product wide, with its first two images side by side (products with one image stay narrow).
 - **Search results**: tabs for all results, products, journal articles and pages; product filters.
 - **Cart**: drawer or page, order note, discounts, unit prices, subscriptions, dynamic checkout buttons.
 
