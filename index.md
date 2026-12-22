@@ -49,7 +49,7 @@ Kouture is a Shopify theme for independent fashion designers and artisan labels:
 ### Home and story sections
 | Section | Use it for |
 |---|---|
-| Hero fade | Up to three full-screen images that cross-fade behind a heading and two buttons. Includes a pause button |
+| Hero fade | Up to three full-screen images that cross-fade behind a heading and two buttons. Includes a pause button. Phones show a narrow slice of a wide image, so set a focal point on each one (in the image setting, click the pencil, then click the person) and the slice follows it |
 | Featured collection | A grid of product cards from one collection |
 | Featured product | One product with its photos, price, variant picker and buy buttons, built from the same blocks as the product page |
 | Craft story | A large image beside the story of a technique, with up to four facts |
