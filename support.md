@@ -30,7 +30,7 @@ Most setup questions are answered in the [guide](index.html) and its [questions 
     <option value="">Not sure</option>
     <option>Kouture</option>
     <option>Zari</option>
-    <option>Khadi</option>
+    <option>Takli</option>
   </select>
 
   <label for="support-version">Theme version</label>

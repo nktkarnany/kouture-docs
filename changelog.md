@@ -14,4 +14,4 @@ First release.
 - Provenance on every product: a numbered passport card, a provenance section and a fabric close-up with numbered details
 - A shoppable lookbook with product pins and a "Shop the look" list that works on any device
 - Lead times beside the price for made-to-order pieces, and a request form for pieces that are sold out
-- Three presets: Kouture, Zari and Khadi
+- Three presets: Kouture, Zari and Takli

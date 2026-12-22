@@ -2,7 +2,7 @@
 title: Kouture theme documentation
 ---
 
-Kouture is a Shopify theme for independent fashion designers and artisan labels: brands that sell a small catalog and want every piece to carry its maker, its material and its making. It has three presets, Kouture, Zari and Khadi.
+Kouture is a Shopify theme for independent fashion designers and artisan labels: brands that sell a small catalog and want every piece to carry its maker, its material and its making. It has three presets, Kouture, Zari and Takli.
 
 [Get support](support.html) · [Release notes](changelog.html)
 
@@ -11,7 +11,7 @@ Kouture is a Shopify theme for independent fashion designers and artisan labels:
 1. Add the theme from the Shopify Theme Store and pick a preset:
    - **Kouture**: quiet luxury and tailoring. Ivory and ink, Cormorant headings, centered logo.
    - **Zari**: bridal and festive handloom. Emerald, gold and ruby, Playfair Display headings, logo on the left, framed product cards.
-   - **Khadi**: everyday natural fiber. Linen tones, Lora and Work Sans, sentence case buttons, rounded corners.
+   - **Takli**: everyday natural fiber. Linen tones, Lora and Work Sans, sentence case buttons, rounded corners.
 2. In **Online Store, Themes, Customize**, open **Theme settings** to set your logo, colors, fonts and style.
 3. Create the menus `main-menu` (header) and `footer` in **Content, Menus**. Menu items with a second level open a dropdown; items with a third level open a full-width mega menu.
 4. Optional: add the custom data in section 4 to show makers, provenance and lead times.
