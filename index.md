@@ -68,7 +68,7 @@ The product information section is built from blocks you can reorder: title, pri
 - **Restock request**: appears only when the selected variant is sold out. It sends you a contact form email with the product and variant. It does not send automatic alerts.
 - **Share links**: Facebook, Pinterest and X links for the product. They work without JavaScript.
 - **Media**: images, videos, YouTube and Vimeo videos and 3D models, with zoom. Selecting a variant shows its image first.
-- Below the product: **Provenance** (the maker and authenticity note), **Fabric close-up** (an image with numbered details) and **Related products**.
+- Below the product: **Provenance** (the maker and authenticity note), **Fabric close-up** (an image with numbered details; pick the products it pictures under **Products** so it only shows on them, or leave that empty to show it on every product. It never shows on gift cards) and **Related products**.
 
 ### Collection, search and cart
 - **Collection banner** and **Product grid**: filters (from the Search and Discovery app), sort, removable filter chips, pagination and an option to show about every Nth product wide, with its first two images side by side (products with one image stay narrow).
